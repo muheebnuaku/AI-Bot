@@ -1,0 +1,35 @@
+services:
+  - type: web
+    name: whatsapp-ai-chatbot
+    env: node
+    plan: starter
+    region: oregon
+    buildCommand: npm install
+    startCommand: npm run start
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: WHATSAPP_API_TOKEN
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: META_PHONE_NUMBER_ID
+        sync: false
+      - key: META_APP_ID
+        sync: false
+      - key: META_APP_SECRET
+        sync: false
+      - key: WEBHOOK_VERIFY_TOKEN
+        sync: false
+      - key: REDIS_URL
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: DYNAMICS_CLIENT_ID
+        sync: false
+      - key: DYNAMICS_CLIENT_SECRET
+        sync: false
+      - key: DYNAMICS_TENANT_ID
+        sync: false
+      - key: DYNAMICS_RESOURCE_URL
+        sync: false
